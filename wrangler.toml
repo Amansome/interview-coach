@@ -1,0 +1,18 @@
+name = "interview-coach"
+main = "src/index.js"
+compatibility_date = "2024-01-01"
+compatibility_flags = ["nodejs_compat"]
+
+[[durable_objects.bindings]]
+name = "COACH_SESSION"
+class_name = "CoachSession"
+
+[[migrations]]
+tag = "v1"
+new_sqlite_classes = ["CoachSession"]
+
+[ai]
+binding = "AI"
+
+[site]
+bucket = "./public"
